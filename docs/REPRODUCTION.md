@@ -67,7 +67,7 @@ Paths relative to the project root. "Redistributable" says whether the file may 
 | `signature_calibration.json` | generated | — | MIT | Yes (**included**) | — | Recommended | `validate_signature.py` | ~5 KB | 2022–2025 validation |
 | `mce_levels.json` | generated | — | MIT | Yes (**included**) | — | Recommended | `calibrate_mce_levels.py` | ~1 KB | same |
 | `validation_events.parquet` + `_downloads/firms_validation`, `_downloads/gdelt` | generated | — | — | — | `FIRMS_MAP_KEY` | Validation only | `validate_signature.py` | ~17 MB + ~30 MB | 48 windows 2022–2025 |
-| Explosive-weapons attacks / attacks on health care | Insecurity Insight; WHO SSA (via HDX) | see `docs/VALIDACAO_SIGNATURE.md` once integrated | CC BY-SA / CC BY | Yes | No | Optional | Being integrated | — | — |
+| Explosive-weapons attacks / attacks on health care | Insecurity Insight; WHO SSA (via HDX) | see [DECISIONS.md](DECISIONS.md) | CC BY-SA / CC BY | Yes | No | **Not used** (no exact coordinates) | — | — | — |
 
 Where the large files live: `pipeline/config.json` → `source_root` and `legacy_data_dir` (default `data/_external`). Stage 3 looks there for the zips/rasters before downloading.
 

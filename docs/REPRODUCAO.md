@@ -67,7 +67,7 @@ Caminhos relativos à raiz do projeto. "Redistribuível" indica se o ficheiro po
 | `signature_calibration.json` | gerado | — | MIT | Sim (**incluído**) | — | Recomendado | `validate_signature.py` | ~5 KB | Validação 2022–2025 |
 | `mce_levels.json` | gerado | — | MIT | Sim (**incluído**) | — | Recomendado | `calibrate_mce_levels.py` | ~1 KB | idem |
 | `validation_events.parquet` + `_downloads/firms_validation`, `_downloads/gdelt` | gerado | — | — | — | `FIRMS_MAP_KEY` | Só para validar | `validate_signature.py` | ~17 MB + ~30 MB | 48 janelas 2022–2025 |
-| Ataques com armas explosivas / ataques à saúde | Insecurity Insight; OMS SSA (via HDX) | ver `docs/VALIDACAO_SIGNATURE.md` quando integrados | CC BY-SA / CC BY | Sim | Não | Opcional | Em integração | — | — |
+| Ataques com armas explosivas / ataques à saúde | Insecurity Insight; OMS SSA (via HDX) | ver [DECISOES.md](DECISOES.md) | CC BY-SA / CC BY | Sim | Não | **Não usado** (sem coordenadas exatas) | — | — | — |
 
 Onde ficam os ficheiros grandes: `pipeline/config.json` → `source_root` e `legacy_data_dir` (por omissão `data/_external`). A etapa 3 procura aí os zips/rasters antes de descarregar.
 

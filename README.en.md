@@ -289,6 +289,7 @@ tests/                     pytest tests
 |---|---|
 | [docs/REPRODUCTION.md](docs/REPRODUCTION.md) | Reproduce from scratch: files, links, licenses, commands, timings, checks |
 | [docs/DATA_AND_LICENSES.md](docs/DATA_AND_LICENSES.md) | License of each dataset, what is included and why |
+| [docs/DECISIONS.md](docs/DECISIONS.md) | All data and method decisions, with the reasons (including data assessed and not used) |
 | [docs/ACLED_EN.md](docs/ACLED_EN.md) | Optional ACLED module: what it adds, access, how to enable, terms |
 | [ATRIBUICOES.md](ATRIBUICOES.md) | Citations requested by each source (PT/EN) |
 | [data/README.md](data/README.md) | Files in `data/` (PT) |
