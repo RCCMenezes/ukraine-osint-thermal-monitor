@@ -27,6 +27,7 @@ The app interface and the code comments are in Portuguese.
 - [Architecture](#architecture)
 - [Data sources](#data-sources)
 - [Model, validation and limitations](#model-validation-and-limitations)
+- [Data needed to reproduce](#data-needed-to-reproduce)
 - [Keys and credentials](#keys-and-credentials)
 - [Installation](#installation)
 - [Quick start](#quick-start)
@@ -171,6 +172,17 @@ Details in [docs/VALIDACAO_SIGNATURE.md](docs/VALIDACAO_SIGNATURE.md), [docs/NIV
 - **Little winter data and short windows**: validation uses 10 days per month; winter has far fewer fires, so December–February results are less solid.
 - **Occupied areas** have less UCDP/GDELT coverage.
 - In the MCE, the infrastructure weights are still hand-picked; the Low/Medium/High levels were calibrated, the weights were not.
+
+## Data needed to reproduce
+
+The repository **does not ship fire and conflict data**: it is obtained with the scripts. In short:
+
+- **Required**: NASA FIRMS fires (free key), UCDP events (free token), GHS rasters (~8 GB, automatic), WRI power plants and geoBoundaries boundaries (automatic), and the 3 HOTOSM GeoJSON files for airports, railways and ports (**manual** from HDX).
+- **Recommended**: FIRMS 2019–2021 baseline, GDELT news, OCHA boundaries (automatic).
+- **Already included**: AQLITY, service access (HeiGIT), calibrated model and MCE levels.
+- **Optional**: ACLED (module off by default) and an LLM key.
+
+Full table (each file, link, license, size, period, how to obtain it and what happens if it is missing): **[docs/REPRODUCTION.md](docs/REPRODUCTION.md)**.
 
 ## Keys and credentials
 

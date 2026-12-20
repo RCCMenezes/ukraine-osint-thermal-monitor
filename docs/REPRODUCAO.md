@@ -4,6 +4,29 @@
 
 Este guia lista **todos** os ficheiros de dados, de onde vêm, que licença têm, e a ordem exata de comandos para chegar à app a funcionar com dados atuais.
 
+## 0. Que dados são necessários (resumo)
+
+Para reproduzir o projeto **por completo** (mapa com focos atuais, probabilidades, MCE e validação) precisa destes dados. Nenhum vem no repositório: obtêm-se com os scripts ou à mão.
+
+| Grupo | Dados | Necessário para | Como se obtém | Conta/chave |
+|---|---|---|---|---|
+| **Obrigatório** | Focos FIRMS últimos 10 dias | Mapa e tudo o resto | Etapa 1, automático | `FIRMS_MAP_KEY` (grátis) |
+| **Obrigatório** | Eventos UCDP GED + Candidate | Conflito recente, rótulo da validação | Etapa 2, automático | `UCDP_ACCESS_TOKEN` (grátis, por email) |
+| **Obrigatório** | Rasters GHS BUILT-S e POP (~8 GB) | Densidade urbana e população (etapa 4 falha sem eles) | Etapa 3, automático | Não |
+| **Obrigatório** | Centrais elétricas WRI | Fator infraestrutura | Etapa 3, automático | Não |
+| **Obrigatório** | Fronteiras geoBoundaries | Oblast de cada foco | Automático | Não |
+| **Obrigatório para o MCE** | Aeroportos, ferrovias, portos (HOTOSM) | Fatores de infraestrutura do MCE (sem eles = 0) | **À mão** no HDX | Não |
+| Recomendado | Linha de base FIRMS 2019–2021 | Separar indústria e queimadas | Etapa 1, automático (1.ª vez) | `FIRMS_MAP_KEY` |
+| Recomendado | Notícias GDELT 30 dias | Variável do modelo | Etapa 2, automático | Não |
+| Recomendado | Fronteiras OCHA dos raions | Acesso a serviços por raion | Etapa 4, automático | Não |
+| Só para validar/recalibrar | FIRMS de arquivo 2022–2025 + GDELT ~690 dias | `validate_signature.py` | Automático | `FIRMS_MAP_KEY` |
+| Já incluído | AQLITY, acesso a serviços (HeiGIT), modelo calibrado, níveis MCE | Separador humanitário, prioridade, probabilidades | No repositório | — |
+| Opcional | ACLED (xlsx HDX ou API) | Módulo ACLED, desligado por omissão | À mão; ver [ACLED.md](ACLED.md) | Conta institucional para API |
+| Opcional | Chave de LLM (Anthropic/OpenAI/HF) | Perguntas em linguagem natural | — | Chave paga/grátis |
+
+**Mínimo para só abrir a app**: nada (abre sem focos; o separador humanitário funciona com os dados incluídos).
+**Mínimo para ver focos atuais com probabilidade**: as duas chaves (FIRMS e UCDP), ~9 GB de disco e os 3 GeoJSON HOTOSM; depois `run_pipeline.py`.
+
 ## 1. Requisitos
 
 | Item | Versão / nota |

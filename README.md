@@ -25,6 +25,7 @@ Painel de análise de fontes abertas (OSINT) que cruza **focos de incêndio dete
 - [Arquitetura](#arquitetura)
 - [Fontes de dados](#fontes-de-dados)
 - [Modelo, validação e limitações](#modelo-validação-e-limitações)
+- [Dados necessários para reproduzir](#dados-necessários-para-reproduzir)
 - [Chaves e credenciais](#chaves-e-credenciais)
 - [Instalação](#instalação)
 - [Arranque rápido](#arranque-rápido)
@@ -169,6 +170,17 @@ Detalhe em [docs/VALIDACAO_SIGNATURE.md](docs/VALIDACAO_SIGNATURE.md), [docs/NIV
 - **Poucos dados de inverno e janelas curtas**: a validação usa 10 dias por mês; no inverno há muito menos focos, por isso os resultados de dezembro–fevereiro são menos sólidos.
 - **Zonas ocupadas** têm menos cobertura UCDP/GDELT.
 - No MCE, os pesos dos fatores de infraestrutura continuam escolhidos à mão; os níveis Baixo/Médio/Alto foram calibrados, os pesos não.
+
+## Dados necessários para reproduzir
+
+O repositório **não traz os dados de focos e conflito**: obtêm-se com os scripts. Em resumo:
+
+- **Obrigatórios**: focos NASA FIRMS (chave grátis), eventos UCDP (token grátis), rasters GHS (~8 GB, automático), centrais WRI e fronteiras geoBoundaries (automáticos), e os 3 GeoJSON HOTOSM de aeroportos, ferrovias e portos (**à mão** no HDX).
+- **Recomendados**: linha de base FIRMS 2019–2021, notícias GDELT, fronteiras OCHA (automáticos).
+- **Já incluídos**: AQLITY, acesso a serviços (HeiGIT), modelo calibrado e níveis do MCE.
+- **Opcionais**: ACLED (módulo desligado por omissão) e chave de LLM.
+
+Tabela completa (cada ficheiro, link, licença, tamanho, período, como se obtém e o que acontece se faltar): **[docs/REPRODUCAO.md](docs/REPRODUCAO.md)**.
 
 ## Chaves e credenciais
 

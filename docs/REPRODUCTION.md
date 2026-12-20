@@ -4,6 +4,29 @@
 
 This guide lists **every** data file, where it comes from, its license, and the exact order of commands to get the app running with current data.
 
+## 0. Which data are needed (summary)
+
+To reproduce the project **fully** (map with current fires, probabilities, MCE and validation) you need this data. None of it ships in the repository: it is obtained with the scripts or manually.
+
+| Group | Data | Needed for | How to obtain | Account/key |
+|---|---|---|---|---|
+| **Required** | FIRMS fires, last 10 days | Map and everything else | Stage 1, automatic | `FIRMS_MAP_KEY` (free) |
+| **Required** | UCDP GED + Candidate events | Recent conflict, validation label | Stage 2, automatic | `UCDP_ACCESS_TOKEN` (free, by email) |
+| **Required** | GHS BUILT-S and POP rasters (~8 GB) | Urban and population density (stage 4 fails without them) | Stage 3, automatic | No |
+| **Required** | WRI power plants | Infrastructure factor | Stage 3, automatic | No |
+| **Required** | geoBoundaries boundaries | Oblast of each fire | Automatic | No |
+| **Required for the MCE** | Airports, railways, ports (HOTOSM) | MCE infrastructure factors (0 without them) | **Manual** from HDX | No |
+| Recommended | FIRMS baseline 2019–2021 | Separate industry and seasonal burning | Stage 1, automatic (first run) | `FIRMS_MAP_KEY` |
+| Recommended | GDELT news, 30 days | Model feature | Stage 2, automatic | No |
+| Recommended | OCHA raion boundaries | Service access by raion | Stage 4, automatic | No |
+| Validation/recalibration only | FIRMS archive 2022–2025 + GDELT ~690 days | `validate_signature.py` | Automatic | `FIRMS_MAP_KEY` |
+| Already included | AQLITY, service access (HeiGIT), calibrated model, MCE levels | Humanitarian tab, priority, probabilities | In the repository | — |
+| Optional | ACLED (HDX xlsx or API) | ACLED module, off by default | Manual; see [ACLED_EN.md](ACLED_EN.md) | Institutional account for the API |
+| Optional | LLM key (Anthropic/OpenAI/HF) | Natural-language questions | — | Paid/free key |
+
+**Minimum to just open the app**: nothing (it opens without fires; the humanitarian tab works with the included data).
+**Minimum to see current fires with probabilities**: both keys (FIRMS and UCDP), ~9 GB of disk and the 3 HOTOSM GeoJSON files; then `run_pipeline.py`.
+
 ## 1. Requirements
 
 | Item | Version / note |
