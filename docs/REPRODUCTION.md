@@ -36,6 +36,7 @@ To reproduce the project **fully** (map with current fires, probabilities, MCE a
 | Disk | ~10 GB free on the first run (GHS rasters ~8 GB + caches ~200 MB) |
 | Network | HTTPS access to firms.modaps.eosdis.nasa.gov, ucdpapi.pcr.uu.se, data.gdeltproject.org, data.humdata.org, geoboundaries.org, github.com, jeodpp.jrc.ec.europa.eu, wri-dataportal-prod.s3.amazonaws.com |
 | Keys | `FIRMS_MAP_KEY` and `UCDP_ACCESS_TOKEN` in `pipeline/.env` (see README, "Keys and credentials") |
+| Email | An **email address of your own** to request the keys: FIRMS sends the key by email; the UCDP token is requested by email (days); ACLED (optional) requires an account with an email, institutional for the API |
 
 ## 2. All data files
 
@@ -75,8 +76,8 @@ Where the large files live: `pipeline/config.json` → `source_root` and `legacy
 
 ```powershell
 # 1. Code and dependencies
-git clone <repository-url> projeto_ucrania_osint
-cd projeto_ucrania_osint
+git clone https://github.com/RCCMenezes/ukraine-osint-thermal-monitor.git
+cd ukraine-osint-thermal-monitor
 py -3.11 -m pip install -r requirements.txt
 
 # 2. Keys

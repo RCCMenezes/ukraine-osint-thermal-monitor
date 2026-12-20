@@ -184,11 +184,19 @@ Tabela completa (cada ficheiro, link, licença, tamanho, período, como se obté
 
 ## Chaves e credenciais
 
+> **É preciso um endereço de email seu para obter as chaves.** Nenhuma fonte dá chave sem email:
+> - **NASA FIRMS** (`FIRMS_MAP_KEY`): escreve o seu email no formulário e a chave chega **por email**, em minutos.
+> - **UCDP** (`UCDP_ACCESS_TOKEN`): o token é pedido **por email** à equipa do UCDP, com uma breve descrição do uso; a resposta demora dias.
+> - **ACLED** (opcional): conta myACLED registada com email; a API só funciona com email **institucional** (universidade, ONG, jornalismo). Ver [docs/ACLED.md](docs/ACLED.md).
+> - **Anthropic / OpenAI / Hugging Face** (opcional): conta com email no site de cada fornecedor.
+>
+> O email é seu e fica entre si e o fornecedor: **não o escreva no código, no `.env` partilhado nem nos commits** (configure o git com o email privado `…@users.noreply.github.com` do GitHub).
+
 As chaves ficam em **`pipeline/.env`** (copie de [`pipeline/.env.example`](pipeline/.env.example)). Esse ficheiro está no `.gitignore` e **nunca deve ir para o git**.
 
 | Variável | Para quê | Obrigatória? | Como obter |
 |---|---|---|---|
-| `FIRMS_MAP_KEY` | Focos de incêndio (etapa 1), arquivo 2019–2021 e janelas da validação | **Sim**, para atualizar dados | Gratuita e imediata: https://firms.modaps.eosdis.nasa.gov/api/map_key/ |
+| `FIRMS_MAP_KEY` | Focos de incêndio (etapa 1), arquivo 2019–2021 e janelas da validação | **Sim**, para atualizar dados | Gratuita; pede-se com o seu email e chega por email: https://firms.modaps.eosdis.nasa.gov/api/map_key/ |
 | `UCDP_ACCESS_TOKEN` | Eventos UCDP (etapa 2), referência da validação | **Sim**, para atualizar dados | Pedido por email: https://ucdp.uu.se/apidocs/ (resposta em dias) |
 | `UCDP_API_VERSION` | Versão do UCDP GED (ex.: `26.1`) | Sim (já preenchida) | — |
 | `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `HF_TOKEN` | Agente em linguagem natural (Motor Analítico, Agente de Risco) | Não; **uma** chega. Sem nenhuma, motor determinístico | https://console.anthropic.com/ · https://platform.openai.com/api-keys · https://huggingface.co/settings/tokens |
@@ -206,8 +214,8 @@ As chaves ficam em **`pipeline/.env`** (copie de [`pipeline/.env.example`](pipel
 Requer **Python 3.11** (Windows, macOS ou Linux).
 
 ```powershell
-git clone <url-do-repositório> projeto_ucrania_osint
-cd projeto_ucrania_osint
+git clone https://github.com/RCCMenezes/ukraine-osint-thermal-monitor.git
+cd ukraine-osint-thermal-monitor
 py -3.11 -m pip install -r requirements.txt
 py -3.11 -m pip install -r requirements-optional.txt   # opcional: agente e GTWR
 copy pipeline\.env.example pipeline\.env               # e preencher as chaves

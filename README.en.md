@@ -186,11 +186,19 @@ Full table (each file, link, license, size, period, how to obtain it and what ha
 
 ## Keys and credentials
 
+> **You need an email address of your own to obtain the keys.** No source issues a key without one:
+> - **NASA FIRMS** (`FIRMS_MAP_KEY`): enter your email in the form and the key arrives **by email** within minutes.
+> - **UCDP** (`UCDP_ACCESS_TOKEN`): the token is requested **by email** from the UCDP team, with a short description of the use; replies take days.
+> - **ACLED** (optional): a myACLED account registered with an email; the API only works with an **institutional** email (university, NGO, journalism). See [docs/ACLED_EN.md](docs/ACLED_EN.md).
+> - **Anthropic / OpenAI / Hugging Face** (optional): an account with an email on each provider's site.
+>
+> The email is yours and stays between you and the provider: **do not write it in code, in a shared `.env` or in commits** (set git to use GitHub's private `…@users.noreply.github.com` address).
+
 Keys live in **`pipeline/.env`** (copy from [`pipeline/.env.example`](pipeline/.env.example)). That file is in `.gitignore` and **must never be committed**.
 
 | Variable | Used for | Required? | How to get it |
 |---|---|---|---|
-| `FIRMS_MAP_KEY` | Fires (stage 1), 2019–2021 archive and validation windows | **Yes**, to update data | Free and instant: https://firms.modaps.eosdis.nasa.gov/api/map_key/ |
+| `FIRMS_MAP_KEY` | Fires (stage 1), 2019–2021 archive and validation windows | **Yes**, to update data | Free; requested with your email and sent by email: https://firms.modaps.eosdis.nasa.gov/api/map_key/ |
 | `UCDP_ACCESS_TOKEN` | UCDP events (stage 2), validation reference | **Yes**, to update data | Requested by email: https://ucdp.uu.se/apidocs/ (reply within days) |
 | `UCDP_API_VERSION` | UCDP GED version (e.g. `26.1`) | Yes (pre-filled) | — |
 | `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `HF_TOKEN` | Natural-language agent (Motor Analítico, Agente de Risco) | No; **one** is enough. Without any, deterministic engine | https://console.anthropic.com/ · https://platform.openai.com/api-keys · https://huggingface.co/settings/tokens |
@@ -208,8 +216,8 @@ Keys live in **`pipeline/.env`** (copy from [`pipeline/.env.example`](pipeline/.
 Requires **Python 3.11** (Windows, macOS or Linux).
 
 ```powershell
-git clone <repository-url> projeto_ucrania_osint
-cd projeto_ucrania_osint
+git clone https://github.com/RCCMenezes/ukraine-osint-thermal-monitor.git
+cd ukraine-osint-thermal-monitor
 py -3.11 -m pip install -r requirements.txt
 py -3.11 -m pip install -r requirements-optional.txt   # optional: agent and GTWR
 copy pipeline\.env.example pipeline\.env               # then fill in the keys
