@@ -26,6 +26,8 @@ data/*
 !data/README.md
 !data/mce_levels.json
 !data/signature_calibration.json
+!data/ukraine_analytics_osint.parquet
+!data/oblast_summary_osint.parquet
 !data/aqlity_dataset-082024_022025.xlsx
 !data/reference/
 data/reference/*

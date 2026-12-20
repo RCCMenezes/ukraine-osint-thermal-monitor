@@ -24,7 +24,7 @@ Para reproduzir o projeto **por completo** (mapa com focos atuais, probabilidade
 | Opcional | ACLED (xlsx HDX ou API) | Módulo ACLED, desligado por omissão | À mão; ver [ACLED.md](ACLED.md) | Conta institucional para API |
 | Opcional | Chave de LLM (Anthropic/OpenAI/HF) | Perguntas em linguagem natural | — | Chave paga/grátis |
 
-**Mínimo para só abrir a app**: nada (abre sem focos; o separador humanitário funciona com os dados incluídos).
+**Mínimo para só abrir a app**: nada. O repositório traz uma **amostra de demonstração** (34 focos de 10–19/12/2026, sem ACLED), por isso o mapa, as probabilidades e o MCE funcionam logo; o separador humanitário usa os dados incluídos.
 **Mínimo para ver focos atuais com probabilidade**: as duas chaves (FIRMS e UCDP), ~9 GB de disco e os 3 GeoJSON HOTOSM; depois `run_pipeline.py`.
 
 ## 1. Requisitos
@@ -62,7 +62,7 @@ Caminhos relativos à raiz do projeto. "Redistribuível" indica se o ficheiro po
 | `ACLED_Ukraine_Remote_Violence.csv` | ACLED API | https://acleddata.com/ | Termos ACLED | **Não** | `ACLED_EMAIL`/`ACLED_PASSWORD`, conta **institucional** | Opcional | `02b_download_acled.py` à mão | — | 2022 → hoje |
 | `aqlity_dataset-082024_022025.xlsx` | AQLITY Frontline Monitoring via HDX | https://data.humdata.org/dataset/ukraine | CC BY-IGO | Sim (**incluído**) | Não | Opcional (separador Humanitário) | Incluído | ~0,3 MB | 08/2024–02/2025 |
 | `reference/UKR_ADM2_access.csv` | HeiGIT Accessibility Indicators via HDX (CSV `*_wide.csv` de hospitais, cuidados primários e educação juntos por raion) | https://data.humdata.org/dataset/ukraine-accessibility-indicators | CC BY-SA | Sim (**incluído**) | Não | Opcional (prioridade final) | Incluído | ~11 KB | — |
-| `ukraine_analytics_osint.parquet`, `oblast_summary_osint.parquet` | gerado | — | — | — | — | Sim (app) | Etapa 4 | <100 KB | — |
+| `ukraine_analytics_osint.parquet`, `oblast_summary_osint.parquet` | gerado (amostra de demonstração incluída) | — | CC BY-SA 4.0 (amostra) | Sim (**amostra incluída**, sem ACLED) | — | Sim (app) | Etapa 4 | <100 KB | — |
 | `ukraine_mce_results_v3.parquet` / `_v5.parquet` | gerado | — | — | — | — | Sim (cache) | Etapa 5 / app | <100 KB | — |
 | `signature_calibration.json` | gerado | — | MIT | Sim (**incluído**) | — | Recomendado | `validate_signature.py` | ~5 KB | Validação 2022–2025 |
 | `mce_levels.json` | gerado | — | MIT | Sim (**incluído**) | — | Recomendado | `calibrate_mce_levels.py` | ~1 KB | idem |

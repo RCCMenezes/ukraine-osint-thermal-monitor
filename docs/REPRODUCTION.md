@@ -24,7 +24,7 @@ To reproduce the project **fully** (map with current fires, probabilities, MCE a
 | Optional | ACLED (HDX xlsx or API) | ACLED module, off by default | Manual; see [ACLED_EN.md](ACLED_EN.md) | Institutional account for the API |
 | Optional | LLM key (Anthropic/OpenAI/HF) | Natural-language questions | — | Paid/free key |
 
-**Minimum to just open the app**: nothing (it opens without fires; the humanitarian tab works with the included data).
+**Minimum to just open the app**: nothing. The repository ships a **demo sample** (34 fires from 10–19/12/2026, no ACLED), so the map, probabilities and MCE work straight away; the humanitarian tab uses the included data.
 **Minimum to see current fires with probabilities**: both keys (FIRMS and UCDP), ~9 GB of disk and the 3 HOTOSM GeoJSON files; then `run_pipeline.py`.
 
 ## 1. Requirements
@@ -62,7 +62,7 @@ Paths relative to the project root. "Redistributable" says whether the file may 
 | `ACLED_Ukraine_Remote_Violence.csv` | ACLED API | https://acleddata.com/ | ACLED terms | **No** | `ACLED_EMAIL`/`ACLED_PASSWORD`, **institutional** account | Optional | `02b_download_acled.py` manually | — | 2022 → today |
 | `aqlity_dataset-082024_022025.xlsx` | AQLITY Frontline Monitoring via HDX | https://data.humdata.org/dataset/ukraine | CC BY-IGO | Yes (**included**) | No | Optional (Humanitarian tab) | Included | ~0.3 MB | 08/2024–02/2025 |
 | `reference/UKR_ADM2_access.csv` | HeiGIT Accessibility Indicators via HDX (the hospitals, primary care and education `*_wide.csv` files joined per raion) | https://data.humdata.org/dataset/ukraine-accessibility-indicators | CC BY-SA | Yes (**included**) | No | Optional (final priority) | Included | ~11 KB | — |
-| `ukraine_analytics_osint.parquet`, `oblast_summary_osint.parquet` | generated | — | — | — | — | Yes (app) | Stage 4 | <100 KB | — |
+| `ukraine_analytics_osint.parquet`, `oblast_summary_osint.parquet` | generated (demo sample included) | — | CC BY-SA 4.0 (sample) | Yes (**sample included**, no ACLED) | — | Yes (app) | Stage 4 | <100 KB | — |
 | `ukraine_mce_results_v3.parquet` / `_v5.parquet` | generated | — | — | — | — | Yes (cache) | Stage 5 / app | <100 KB | — |
 | `signature_calibration.json` | generated | — | MIT | Yes (**included**) | — | Recommended | `validate_signature.py` | ~5 KB | 2022–2025 validation |
 | `mce_levels.json` | generated | — | MIT | Yes (**included**) | — | Recommended | `calibrate_mce_levels.py` | ~1 KB | same |

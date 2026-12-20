@@ -175,7 +175,7 @@ Details in [docs/VALIDACAO_SIGNATURE.md](docs/VALIDACAO_SIGNATURE.md), [docs/NIV
 
 ## Data needed to reproduce
 
-The repository **does not ship fire and conflict data**: it is obtained with the scripts. In short:
+The repository **does not ship the full fire and conflict data** (only a small demo sample): it is obtained with the scripts. In short:
 
 - **Required**: NASA FIRMS fires (free key), UCDP events (free token), GHS rasters (~8 GB, automatic), WRI power plants and geoBoundaries boundaries (automatic), and the 3 HOTOSM GeoJSON files for airports, railways and ports (**manual** from HDX).
 - **Recommended**: FIRMS 2019–2021 baseline, GDELT news, OCHA boundaries (automatic).
@@ -223,7 +223,7 @@ On macOS/Linux use `python3.11` instead of `py -3.11` and `cp` instead of `copy`
 
 Manually: `py -3.11 app.py` and open http://127.0.0.1:8090.
 
-The repository **does not ship fire and conflict data** (it is large and some of it cannot be redistributed). Without it the map is empty, but the humanitarian tab works. Generate it as described below.
+The repository only ships a **demo sample** (34 fires from 10–19/12/2026, no ACLED data), so the app opens straight away with a map, probabilities and MCE, without keys. For current data, generate it as described below (the sample is replaced).
 
 ## Updating the data
 

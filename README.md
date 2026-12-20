@@ -173,7 +173,7 @@ Detalhe em [docs/VALIDACAO_SIGNATURE.md](docs/VALIDACAO_SIGNATURE.md), [docs/NIV
 
 ## Dados necessários para reproduzir
 
-O repositório **não traz os dados de focos e conflito**: obtêm-se com os scripts. Em resumo:
+O repositório **não traz os dados completos de focos e conflito** (só uma pequena amostra de demonstração): obtêm-se com os scripts. Em resumo:
 
 - **Obrigatórios**: focos NASA FIRMS (chave grátis), eventos UCDP (token grátis), rasters GHS (~8 GB, automático), centrais WRI e fronteiras geoBoundaries (automáticos), e os 3 GeoJSON HOTOSM de aeroportos, ferrovias e portos (**à mão** no HDX).
 - **Recomendados**: linha de base FIRMS 2019–2021, notícias GDELT, fronteiras OCHA (automáticos).
@@ -221,7 +221,7 @@ Em macOS/Linux use `python3.11` em vez de `py -3.11` e `cp` em vez de `copy`.
 
 Manualmente: `py -3.11 app.py` e abrir http://127.0.0.1:8090.
 
-O repositório **não traz os dados de focos e de conflito** (são grandes e alguns não podem ser redistribuídos). Sem eles o mapa fica vazio, mas o separador Humanitário funciona. Gere-os como descrito a seguir.
+O repositório traz só uma **amostra de demonstração** (34 focos de 10–19/12/2026, sem dados ACLED), para a app abrir já com mapa, probabilidades e MCE, sem chaves. Para dados atuais, gere-os como descrito a seguir (a amostra é substituída).
 
 ## Atualizar os dados
 

@@ -22,6 +22,7 @@ Rule followed: the repository only includes **small** files whose license allows
 | Access to hospitals, primary care and schools | HeiGIT (Accessibility Indicators) | **CC BY-SA** (HDX metadata) | **Yes** (`data/reference/UKR_ADM2_access.csv`, 11 KB) — this file stays under **CC BY-SA** | Small, license allows | Included | Yes: HeiGIT |
 | Explosive-weapons incidents (Ukraine) | Insecurity Insight | **CC BY-SA** (HDX metadata); caveat: incidents not verified nor exhaustive | **No** (for now) | Being integrated; obtained by script | Download script (in preparation) | Yes: Insecurity Insight |
 | Attacks on health care (SSA) | World Health Organization | **CC BY** (HDX metadata) | **No** (for now) | Being integrated | Download script (in preparation) | Yes: WHO SSA |
+| Demo sample (`data/ukraine_analytics_osint.parquet`, `data/oblast_summary_osint.parquet`) | This project, derived from FIRMS, UCDP, GDELT, GHSL, WRI, OCHA, geoBoundaries, HeiGIT | Inherits the sources' licenses; since it contains HeiGIT columns (CC BY-SA), the file is distributed under **CC BY-SA 4.0** | **Yes** (34 fires, ~30 KB) | So the app opens with a map without keys; **no ACLED columns** | Included; the pipeline replaces it | Yes: all listed sources ([ATRIBUICOES.md](../ATRIBUICOES.md)) |
 | Calibrated model (`signature_calibration.json`) and levels (`mce_levels.json`) | This project | MIT | **Yes** | Small; **trained without ACLED** (see note) | Included / `validate_signature.py` | — |
 
 ## Note on ACLED
