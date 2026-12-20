@@ -1,0 +1,54 @@
+{
+  "medium": 0.18,
+  "high": 0.23,
+  "high_min_prob": 0.3,
+  "rule": "Médio: taxa da faixa >= 1.5x base (27.7%); Alto: taxa >= 55% (anos de treino)",
+  "base_rate_train": 0.18481363869643316,
+  "train_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "test_year": 2025,
+  "levels_test": [
+    {
+      "nivel": "Baixo",
+      "focos": 30644,
+      "taxa": 0.08494321890092678,
+      "parte": 0.636983453895402
+    },
+    {
+      "nivel": "Médio",
+      "focos": 8330,
+      "taxa": 0.26554621848739496,
+      "parte": 0.17315207449904382
+    },
+    {
+      "nivel": "Alto",
+      "focos": 9134,
+      "taxa": 0.5893365447777534,
+      "parte": 0.18986447160555417
+    }
+  ],
+  "levels_all": [
+    {
+      "nivel": "Baixo",
+      "focos": 115453,
+      "taxa": 0.06625206794106693,
+      "parte": 0.6680843922875727
+    },
+    {
+      "nivel": "Médio",
+      "focos": 26726,
+      "taxa": 0.24893362268951583,
+      "parte": 0.15465361201768396
+    },
+    {
+      "nivel": "Alto",
+      "focos": 30633,
+      "taxa": 0.6183854013645415,
+      "parte": 0.1772619956947434
+    }
+  ],
+  "created": "2026-12-20"
+}

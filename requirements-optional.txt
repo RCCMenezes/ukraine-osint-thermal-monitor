@@ -1,0 +1,9 @@
+# Opcional: ativa o agente smolagents no "Motor Analitico", no "Agente de
+# Risco" e em pipeline/import_agent.py --query. Sem estes pacotes a app usa
+# o motor deterministico automaticamente.
+smolagents
+litellm==1.83.1
+
+# Opcional: camada GTWR de pipeline/analysis_agent.py (--experimental-gtwr).
+# O setup.py do mgtwr e incompativel com setuptools recentes; instalar com:
+#   pip install "setuptools<66" mgtwr

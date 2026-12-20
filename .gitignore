@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Credenciais e chaves (NUNCA versionar)
+.env
+*.env
+!pipeline/.env.example
+*.key
+*.pem
+*token*.txt
+*key*.txt
+*pass*.txt
+firms.txt
+ucdp.txt
+UCDP.txt
+hugging_face.txt
+acled.txt
+
+# Dados: gerados pelo pipeline ou descarregados (ver data/README.md)
+data/*
+!data/README.md
+!data/mce_levels.json
+!data/signature_calibration.json
+!data/aqlity_dataset-082024_022025.xlsx
+!data/reference/
+data/reference/*
+!data/reference/UKR_ADM2_access.csv
+
+# Logs, cópias e temporários
+*.log
+.Rhistory
+_backup_*/
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

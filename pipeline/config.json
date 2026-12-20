@@ -1,0 +1,51 @@
+{
+  "country_name": "Ukraine",
+  "country_iso3": "UKR",
+  "firms_dataset": "VIIRS_NOAA20_NRT",
+  "firms_datasets": [
+    "VIIRS_NOAA20_NRT",
+    "VIIRS_NOAA21_NRT",
+    "VIIRS_SNPP_NRT",
+    "MODIS_NRT"
+  ],
+  "firms_days": 10,
+  "firms_bbox": [
+    22.0,
+    44.0,
+    41.5,
+    53.5
+  ],
+  "firms_baseline_dataset": "VIIRS_SNPP_SP",
+  "firms_baseline_start": "2019-01-01",
+  "firms_baseline_end": "2021-12-31",
+  "baseline_industrial_min_months": 12,
+  "baseline_seasonal_min_years": 2,
+  "ucdp_start_year": 2022,
+  "ucdp_api_version": "26.1",
+  "ucdp_country_gwno": 369,
+  "ucdp_include_candidate": true,
+  "conflict_distance_km": 15.0,
+  "conflict_lookback_days": 90,
+  "match_distance_km": 10.0,
+  "match_days": 2,
+  "corroboration_km": 1.0,
+  "validation_datasets": [
+    "VIIRS_NOAA20_SP",
+    "VIIRS_SNPP_SP",
+    "MODIS_SP"
+  ],
+  "validation_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "urban_threshold": 10.0,
+  "source_root": "data/_external",
+  "legacy_data_dir": "data/_external",
+  "output_data_dir": "data",
+  "acled_start": "2022-01-01",
+  "validation_gdelt": true,
+  "gdelt_days": 30,
+  "use_acled": false
+}

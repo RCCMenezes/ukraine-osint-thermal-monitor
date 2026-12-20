@@ -1,0 +1,10 @@
+[project]
+name = "projeto-ucrania-osint"
+version = "5.0.0"
+description = "Monitoramento geoespacial OSINT da Ucrania (FIRMS, UCDP, MCE, AQLITY)."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Raiz (mce_engine) e pipeline/ (common, analysis_agent, import_agent).
+pythonpath = [".", "pipeline"]
